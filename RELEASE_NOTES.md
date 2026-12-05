@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://raw.githubusercontent.com/Akhouri-Systems/APIC/main/readme/release-cover.svg" alt="APIC release banner: APIC_v2.zip for Windows 10 and 11, 64-bit" width="100%">
+<img src="https://raw.githubusercontent.com/Akhouri-Systems/APIC/main/readme/release-banner.svg" alt="APIC release banner: APIC_v2.zip for Windows 10 and 11, 64-bit" width="100%">
 
 <br><br>
 
