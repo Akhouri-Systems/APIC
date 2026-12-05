@@ -1,397 +1,222 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=venom&color=0:0a0a0a,50:1a1a1a,100:0a0a0a&height=240&section=header&text=APIC&fontSize=90&fontColor=C9A84C&fontAlignY=42&animation=fadeIn&desc=Advanced%20Image%20Processing%20Center&descAlignY=66&descSize=20&descColor=F0ECE0" width="100%" />
-
-<a href="https://github.com/Akhouri-Anmol-Kumar/APIC">
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=900&color=C9A84C&center=true&vCenter=true&width=700&lines=Edit.+Convert.+Compress.+Search.;One+app.+Zero+cloud.+Zero+ads.;Your+images.+Your+machine.+Your+rules.;Extract+%E2%86%92+Run+APIC.exe+%E2%86%92+Done." alt="APIC tagline" />
-</a>
+<img src="assets/readme/hero.svg" alt="APIC - Advanced Image Processing Center" width="100%">
 
 <br><br>
 
-<a href="https://github.com/Akhouri-Anmol-Kumar/APIC/releases/download/APIC/APIC.zip">
-<img src="https://img.shields.io/badge/%E2%AC%87%EF%B8%8F%20%20DOWNLOAD%20APIC%20FOR%20WINDOWS-C9A84C?style=for-the-badge&labelColor=0a0a0a&logoColor=C9A84C" height="52" alt="Download APIC" />
-</a>
+<a href="#"><img src="assets/readme/download.svg" alt="Download APIC for Windows" width="640"></a>
+
+<br>
+
+<a href="https://github.com/Akhouri-Systems/APIC/stargazers"><img src="https://img.shields.io/github/stars/Akhouri-Systems/APIC?style=for-the-badge&label=STARS&labelColor=000000&color=ffffff" alt="Stars"></a>
+<a href="https://github.com/Akhouri-Systems/APIC/forks"><img src="https://img.shields.io/github/forks/Akhouri-Systems/APIC?style=for-the-badge&label=FORKS&labelColor=000000&color=ffffff" alt="Forks"></a>
+<a href="https://github.com/Akhouri-Systems/APIC/releases"><img src="https://img.shields.io/github/downloads/Akhouri-Systems/APIC/total?style=for-the-badge&label=DOWNLOADS&labelColor=000000&color=ffffff" alt="Total downloads"></a>
+<img src="https://img.shields.io/badge/PLATFORM-WINDOWS-000000?style=for-the-badge&labelColor=000000&color=ffffff" alt="Windows">
+<img src="https://img.shields.io/badge/BUILT%20WITH-PYTHON%20%2B%20PYQT6-000000?style=for-the-badge&labelColor=000000&color=ffffff" alt="Python and PyQt6">
 
 <br><br>
 
-<img src="https://img.shields.io/github/downloads/Akhouri-Anmol-Kumar/APIC/total?style=for-the-badge&label=DOWNLOADS&color=C9A84C&labelColor=0a0a0a&logo=github&logoColor=C9A84C" alt="Total downloads" />
-<img src="https://img.shields.io/github/stars/Akhouri-Anmol-Kumar/APIC?style=for-the-badge&label=STARS&color=C9A84C&labelColor=0a0a0a&logo=github&logoColor=C9A84C" alt="Stars" />
-<img src="https://img.shields.io/github/forks/Akhouri-Anmol-Kumar/APIC?style=for-the-badge&label=FORKS&color=C9A84C&labelColor=0a0a0a&logo=github&logoColor=C9A84C" alt="Forks" />
-<img src="https://img.shields.io/github/v/release/Akhouri-Anmol-Kumar/APIC?style=for-the-badge&label=LATEST&color=C9A84C&labelColor=0a0a0a" alt="Latest release" />
-
-<br>
-
-<img src="https://img.shields.io/badge/Platform-Windows-0078D6?style=flat-square&logo=windows&logoColor=white" />
-<img src="https://img.shields.io/badge/Built%20With-Python%20%7C%20PyQt6-3776AB?style=flat-square&logo=python&logoColor=white" />
-<img src="https://img.shields.io/badge/100%25-Offline-0a0a0a?style=flat-square" />
-<img src="https://img.shields.io/badge/Ads-Zero-0a0a0a?style=flat-square" />
-<img src="https://img.shields.io/badge/Made%20in-India-FF9933?style=flat-square" />
-
-<br><br>
-
-<img width="600" alt="APIC" src="https://github.com/user-attachments/assets/85f2f81d-df97-4652-a8ad-b5474f15eff6" />
-
-<br><br>
-
-**Edit, convert, compress & manage images — all in one fast, modern Windows desktop app.**
-<br>
-<sub>An <b>Akhouri Systems</b> product</sub>
-
-<br>
-
-[**⬇️ Download**](https://github.com/Akhouri-Anmol-Kumar/APIC/releases/download/APIC/APIC.zip) &nbsp;·&nbsp; [**🎬 Demo**](#-see-it-in-action) &nbsp;·&nbsp; [**✨ Features**](#-everything-in-one-place) &nbsp;·&nbsp; [**🗺️ Roadmap**](#%EF%B8%8F-roadmap) &nbsp;·&nbsp; [**🐛 Report a Bug**](../../issues)
+**[Why APIC](#why-apic)** &nbsp;·&nbsp; **[Colour](#colour-science)** &nbsp;·&nbsp; **[Editing](#editing-suite)** &nbsp;·&nbsp; **[Formats](#develop--formats)** &nbsp;·&nbsp; **[Export](#export--privacy)** &nbsp;·&nbsp; **[Batch](#batch--search)** &nbsp;·&nbsp; **[Engine](#engine)** &nbsp;·&nbsp; **[Specs](#spec-sheet)** &nbsp;·&nbsp; **[Build](#build-from-source)**
 
 </div>
 
 <br>
 
----
+<img src="assets/readme/stats.svg" alt="APIC by the numbers" width="100%">
 
 <br>
 
-<h1 align="center">🎬 See It In Action</h1>
-
-<p align="center">
-<img src="./assets/apic-demo.gif" width="90%" alt="APIC demo: edit, convert, compress, search" />
-</p>
-
-<p align="center"><i>Real-time walkthrough. No cuts, no cloud, just APIC running locally.</i></p>
+<img src="assets/readme/app.svg" alt="APIC editor interface" width="100%">
 
 <br>
 
----
+<img src="assets/readme/h01.svg" alt="01 Why APIC" width="100%" id="why-apic">
+
+<img src="assets/readme/bento.svg" alt="Six ideas APIC is built around" width="100%">
 
 <br>
 
-<h1 align="center">⚡ Get Started in 10 Seconds</h1>
+<img src="assets/readme/h02.svg" alt="02 Colour science" width="100%" id="colour-science">
 
-<div align="center">
+APIC treats colour as a first-class citizen. Pixels stay in floating point from the moment a file opens until the single, final quantisation on export, and every profile you open is kept, not flattened.
 
-| 1 | 2 | 3 |
-|:---:|:---:|:---:|
-| **⬇️ Download**<br><sub>Grab the ZIP</sub> | **📂 Extract**<br><sub>Anywhere you like</sub> | **🚀 Run `APIC.exe`**<br><sub>That's it</sub> |
-
-<sub>No installer. No account. No Python required.</sub>
-
-<br>
-
-<a href="https://github.com/Akhouri-Anmol-Kumar/APIC/releases/download/APIC/APIC.zip">
-<img src="https://img.shields.io/badge/%E2%AC%87%EF%B8%8F%20%20GET%20APIC.zip-C9A84C?style=for-the-badge&labelColor=0a0a0a&logoColor=C9A84C" height="44" alt="Get APIC.zip" />
-</a>
-
-</div>
+| | |
+|:--|:--|
+| **16-bit float pipeline** | All adjustments run in float maths with one rounding step at export. Smooth gradients stay smooth. |
+| **Real ICC profiles** | Adobe RGB, Display P3, ProPhoto and Rec.2020 are generated as proper ICC profiles, alongside sRGB and any embedded or custom profile you load. |
+| **Convert or Assign** | Convert between spaces with rendering intent control, or assign a profile to untagged images. Two different jobs, two different tools. |
+| **Soft proofing** | Preview how an image will look on another device or paper, with a gamut warning for colours that will not survive the trip. `Ctrl+Shift+Y` |
+| **CMYK export** | Output CMYK to JPEG and TIFF for print workflows. |
+| **Monitor-aware display** | Set your display profile and see colour the way it will actually land. `Ctrl+Shift+K` |
+| **Deep-colour saves** | 16 bits per channel is preserved on export to formats that can hold it. |
 
 <br>
 
----
+<img src="assets/readme/h03.svg" alt="03 Editing suite" width="100%" id="editing-suite">
+
+| | |
+|:--|:--|
+| **Layers** | Pixel layers with **18 blend modes**: Normal, Multiply, Screen, Overlay, Soft Light, Hard Light, Darken, Lighten, Colour Dodge, Colour Burn, Linear Burn, Linear Dodge, Difference, Exclusion, Hue, Saturation, Colour and Luminosity. |
+| **Masks & selections** | Layer masks and selections with adjustable feather, plus select all, deselect and invert from the keyboard. |
+| **Curves** | Full RGB and per-channel curve editor. |
+| **HSL mixer** | **8-band** hue, saturation and luminance control for surgical colour work. |
+| **Tone & light** | Exposure, brightness, contrast, gamma, levels, highlights and shadows, vibrance, saturation, temperature. |
+| **Retouching** | Clone, heal, spot heal, red-eye removal and liquify, as brush strokes you can undo. |
+| **Detail** | Gaussian blur, unsharp mask, denoise, pixelate, vignette and lens tools. |
+| **Text & overlays** | Text overlay, image overlay and borders, composited on layers. |
+| **Geometry** | Crop, rotate with selectable resampling (nearest, bilinear, bicubic, Lanczos), flip and resize. |
+| **Auto Enhance** | One click applies levels, white balance and vibrance as ordinary editable steps. Nothing is baked in. |
+| **Split view** | Drag a divider across the canvas and compare before and after on the same image. |
+| **Undo and redo** | Step back and forward through your edits. `Ctrl+Z` / `Ctrl+Shift+Z` |
+
+Nothing is destructive. Your original file is never written to unless you tell it to be.
 
 <br>
 
-<h1 align="center">🚀 Why APIC?</h1>
+<img src="assets/readme/h04.svg" alt="04 Develop and formats" width="100%" id="develop--formats">
 
-<div align="center">
+| Group | Formats |
+|:--|:--|
+| **Everyday** | PNG, JPEG, WebP, BMP, GIF, ICO |
+| **Pro & print** | TIFF, JPEG 2000, TGA, DDS |
+| **Next-gen** | AVIF, HEIC / HEIF, JPEG XL |
+| **Camera RAW** | Develop straight from the sensor data with white balance, exposure, highlight recovery and noise reduction |
+| **Photoshop** | PSD and PSB, with layers |
+| **Projects** | `.apic` project files that keep layers, masks, text and edit history, protected by an integrity hash |
 
-Most image tools do **one** thing. One edits, one converts, one compresses.
-<br>
-**APIC does all of it, in one place, on your machine.**
-
-</div>
-
-<br>
-
-<div align="center">
-
-| 😩 Without APIC | 😎 With APIC |
-|:---|:---|
-| Five apps for five jobs | **One** app for everything |
-| Upload your photos to random websites | **100% offline**, files never leave your PC |
-| Ads, watermarks, paywalls | **Zero ads** |
-| Convert files one by one | **Batch** an entire folder at once |
-| Clunky, outdated interfaces | **Clean dark UI**, built to stay out of your way |
-
-</div>
+Open formats are detected at startup, so the app only offers what your machine can really read and write.
 
 <br>
 
----
+<img src="assets/readme/h05.svg" alt="05 Export and privacy" width="100%" id="export--privacy">
+
+### Smart Export and Format Advisor
+
+Stop guessing quality sliders. Smart Export encodes the real file in the background and shows you the result next to the original, with the exact size on disk.
+
+- **Format Advisor** measures PSNR for each candidate format and recommends the smallest file that still looks identical.
+- **Target size** mode finds the best quality that fits under a byte budget, handy for upload limits.
+- **Presets** for Web, Social media, Email attachment and more, shared with Batch Studio.
+- Control over chroma subsampling, lossless modes, longest-side limits (never upscales) and metadata stripping.
+
+### Privacy Inspector
+
+Before a photo leaves your machine, APIC shows you what it is carrying: GPS coordinates, camera make and serial number, owner name, software and timestamps. One switch removes it all on export, including from RAW-derived files.
 
 <br>
 
-<h1 align="center">✨ Everything In One Place</h1>
+<img src="assets/readme/h06.svg" alt="06 Batch and search" width="100%" id="batch--search">
 
-<table align="center">
-<tr>
-<td align="center" width="20%">🖊️<br><br><b>Edit</b><br><sub>Quick, no-fuss editing in a modern workspace</sub></td>
-<td align="center" width="20%">🔄<br><br><b>Convert</b><br><sub>10 formats, one click, batch ready</sub></td>
-<td align="center" width="20%">📦<br><br><b>Compress</b><br><sub>Smaller files, same visual quality</sub></td>
-<td align="center" width="20%">🔍<br><br><b>Search</b><br><sub>Find and organize images across folders</sub></td>
-<td align="center" width="20%">⚡<br><br><b>Batch</b><br><sub>Set it once, apply to all</sub></td>
-</tr>
-</table>
+### Batch Studio `Ctrl+3`
 
-<br>
+Apply a preset, resize, convert, rename with templates and strip metadata across a whole folder in a single pass. Runs on parallel workers with live progress, handles name conflicts safely (rename, skip or overwrite, never your source) and can be cancelled at any moment.
 
-<details open>
-<summary><b>🖼️ &nbsp;Image Editing</b></summary>
-<br>
+### Search `Ctrl+4`
 
-- Open images instantly, with drag & drop support
-- Modern editing workspace
-- Smooth, responsive desktop experience
+Scan a folder tree, recursively if you like, and browse every image as a thumbnail with its size and dimensions. Send results straight into the editor or into a batch.
 
-</details>
+### Command palette `Ctrl+K`
 
-<details open>
-<summary><b>🔄 &nbsp;Image Conversion</b></summary>
-<br>
-
-Convert between every format you actually use:
-
-<div align="center">
-
-`PNG` &nbsp; `JPG` &nbsp; `JPEG` &nbsp; `WEBP` &nbsp; `BMP` &nbsp; `TIFF` &nbsp; `GIF` &nbsp; `ICO` &nbsp; `HEIC` &nbsp; `AVIF`
-
-</div>
-
-- Batch conversion: convert an entire folder in one go
-- High-speed local processing, no cloud round-trip
-
-</details>
-
-<details open>
-<summary><b>📦 &nbsp;Smart Compression</b></summary>
-<br>
-
-- Reduce file size significantly
-- Preserve visual quality
-- Faster sharing, less storage used
-
-</details>
-
-<details open>
-<summary><b>🔍 &nbsp;Image Search</b></summary>
-<br>
-
-- Quickly locate and organize images across folders
-
-</details>
-
-<details open>
-<summary><b>⚡ &nbsp;Built for Productivity</b></summary>
-<br>
-
-- Drag & drop everywhere
-- Keyboard shortcuts
-- Multi-file workflow
-- Clean, distraction-free dark UI
-
-</details>
+Every action in APIC is one keystroke away. Type what you want to do and press Enter.
 
 <br>
 
----
+<img src="assets/readme/h07.svg" alt="07 Engine" width="100%" id="engine">
+
+APIC ships with two interchangeable processing engines that are tested against each other.
+
+| | |
+|:--|:--|
+| **OpenCL GPU engine** | Every operation has a kernel. Runs on NVIDIA, AMD and Intel GPUs. |
+| **CPU reference engine** | NumPy-based, bit-for-bit comparable. It is the ground truth the GPU path is tested against. |
+| **Automatic fallback** | If an image does not fit in VRAM, or the driver throws any error, APIC switches to the CPU engine instantly and keeps going. You never see a crash dialog for it. |
+| **Large images** | A default safety ceiling of **250 megapixels** protects against decompression bombs while still opening serious panoramas. |
+| **Smart caching** | Re-renders only what changed so sliders stay live. |
+| **Crash-safe** | Atomic file writes, autosave and session recovery. |
+| **Responsive UI** | Heavy work runs on background workers; the interface never freezes. |
+| **Tested** | **314 automated tests** across **16,000+ lines** of Python. |
 
 <br>
 
-<h1 align="center">🔒 Private by Design</h1>
+<img src="assets/readme/h08.svg" alt="08 Spec sheet" width="100%" id="spec-sheet">
 
-<div align="center">
-
-<table>
-<tr>
-<td align="center" width="33%">🛡️<br><b>100% Offline</b><br><sub>Your images never leave your computer</sub></td>
-<td align="center" width="33%">🚫<br><b>Zero Ads</b><br><sub>No banners, no popups, no nonsense</sub></td>
-<td align="center" width="33%">🪶<br><b>Lightweight</b><br><sub>Fast to launch, easy on your system</sub></td>
-</tr>
-</table>
-
-</div>
-
-<br>
-
----
-
-<br>
-
-<h1 align="center">🏗️ Built With</h1>
-
-<p align="center">
-<img src="https://skillicons.dev/icons?i=python,vscode,git,github,windows&theme=dark" />
-</p>
-
-<div align="center">
-
-**Python** · **PyQt6** · Modular Architecture · Object-Oriented Design
-
-</div>
-
-<br>
+| Category | Specification |
+|:--|:--|
+| **Processing precision** | 16-bit per channel, float pipeline |
+| **Colour management** | ICC profiles for sRGB, Adobe RGB, Display P3, ProPhoto, Rec.2020 and custom; convert, assign, soft proof, gamut warning, CMYK |
+| **Acceleration** | OpenCL (NVIDIA / AMD / Intel) with automatic CPU fallback |
+| **Maximum image size** | 250 MP (default ceiling) |
+| **Layers** | Pixel layers, masks, 18 blend modes |
+| **Colour tools** | RGB and per-channel curves, 8-band HSL, levels, temperature, vibrance |
+| **Retouching** | Clone, heal, spot heal, red-eye, liquify |
+| **Input formats** | PNG, JPEG, WebP, BMP, GIF, ICO, TIFF, JPEG 2000, TGA, DDS, AVIF, HEIC/HEIF, JPEG XL, PSD/PSB, Camera RAW |
+| **Output formats** | Everything your installed codecs can write, plus CMYK JPEG and TIFF |
+| **Export tools** | Smart Export, Format Advisor (PSNR), target file size, presets, Batch Studio |
+| **Privacy** | Metadata inspector and one-click stripping, zero telemetry, no network access, no accounts |
+| **Projects** | `.apic` with layers, masks, text and history, hash-verified |
+| **Reliability** | Atomic writes, autosave, crash recovery, cancellable batch jobs |
+| **Interface** | Black and white UI, command palette, split view, histogram, full keyboard control |
+| **Codebase** | Python, PyQt6, NumPy, Pillow, OpenCL |
+| **Quality** | 314 tests |
 
 <details>
-<summary><b>📂 &nbsp;Project Structure</b></summary>
+<summary><b>Keyboard shortcuts</b></summary>
+
 <br>
 
-```text
-APIC/
-│
-├── modules/
-│   ├── home_screen.py
-│   ├── edit_mode.py
-│   ├── convert_mode.py
-│   ├── compress_mode.py
-│   └── search_mode.py
-│
-├── themes/
-│   └── dark_theme.py
-│
-├── assets/
-│
-└── main.py
-```
+| Action | Shortcut | Action | Shortcut |
+|:--|:--|:--|:--|
+| Open | `Ctrl+O` | Command palette | `Ctrl+K` |
+| Save project | `Ctrl+S` | Export | `Ctrl+E` |
+| Save as | `Ctrl+Shift+S` | Batch Studio | `Ctrl+3` |
+| Undo | `Ctrl+Z` | Search | `Ctrl+4` |
+| Redo | `Ctrl+Shift+Z` / `Ctrl+Y` | Fit to window | `Ctrl+0` |
+| Select all | `Ctrl+A` | Zoom in / out | `Ctrl+=` / `Ctrl+-` |
+| Deselect | `Ctrl+D` | Soft proof | `Ctrl+Shift+Y` |
+| Invert selection | `Ctrl+Shift+I` | Display profile | `Ctrl+Shift+K` |
 
 </details>
 
 <br>
 
----
+<img src="assets/readme/h09.svg" alt="09 Platforms" width="100%" id="platforms">
+
+<img src="assets/readme/platforms.svg" alt="Windows available, Linux in development, macOS planned" width="100%">
 
 <br>
 
-<h1 align="center">🗺️ Roadmap</h1>
-
-<div align="center">
-
-| | Feature | Status |
-|:---:|:---|:---:|
-| 🤖 | AI Image Enhancement | 🔜 Planned |
-| ✂️ | Background Removal | 🔜 Planned |
-| 🗂️ | Batch Editing | 🔜 Planned |
-| 🏷️ | Metadata Editor | 🔜 Planned |
-| 🎨 | Image Filters | 🔜 Planned |
-| 📤 | Additional Export Formats | 🔜 Planned |
-| 🧩 | Plugin Support | 🔜 Planned |
-| 🚀 | Performance Optimization | 🚧 In Progress |
-
-<sub><b>Current focus:</b> &nbsp; User Experience · Performance · Processing Speed · Stability · AI-Powered Features</sub>
-
-</div>
-
-<br>
-
----
-
-<br>
-
-<h1 align="center">🛠️ Run From Source</h1>
-
-<div align="center"><sub>For developers who'd rather build it themselves</sub></div>
+<img src="assets/readme/h10.svg" alt="10 Build from source" width="100%" id="build-from-source">
 
 ```bash
-git clone https://github.com/Akhouri-Anmol-Kumar/APIC.git
+git clone https://github.com/Akhouri-Systems/APIC.git
 cd APIC
+python -m venv .venv
+.venv\Scripts\activate          # Windows
 pip install -r requirements.txt
 python main.py
 ```
 
-<br>
+Optional codecs unlock more formats: `pillow-heif` for HEIC/HEIF, `pillow-avif-plugin` for AVIF and `pillow-jxl-plugin` for JPEG XL. GPU acceleration needs `pyopencl` and a working OpenCL driver; without them APIC simply runs on the CPU engine.
 
----
-
-<br>
-
-<h1 align="center">🙋 FAQ</h1>
-
-<details>
-<summary><b>Do I need to install Python?</b></summary>
-<br>
-No. Download the release ZIP, extract it, and run <code>APIC.exe</code>. Python is only needed if you want to run from source.
-</details>
-
-<details>
-<summary><b>Does APIC upload my images anywhere?</b></summary>
-<br>
-No. APIC is 100% offline. All processing happens locally on your PC.
-</details>
-
-<details>
-<summary><b>Is it free?</b></summary>
-<br>
-Yes, and it has zero ads.
-</details>
-
-<details>
-<summary><b>Can I convert a whole folder at once?</b></summary>
-<br>
-Yes. Batch conversion lets you convert an entire folder in one go.
-</details>
-
-<details>
-<summary><b>Windows shows a warning when I run the .exe. Is that normal?</b></summary>
-<br>
-Windows can show a SmartScreen prompt for apps from smaller independent developers. If you downloaded APIC from this repository's Releases page, you can choose <b>More info → Run anyway</b>.
-</details>
-
-<br>
-
----
-
-<br>
-
-<h1 align="center">🤝 Contributing</h1>
-
-<div align="center">
-
-Issues, suggestions and feature requests are always welcome.
-<br>
-Found a bug or have an idea? [**Open an Issue**](../../issues). Every report makes APIC better.
-
-</div>
-
-<br>
-
----
+```bash
+python -m pytest              # run the test suite
+pyinstaller apic.spec         # package a standalone build
+```
 
 <br>
 
 <div align="center">
 
-## ⭐ Support the Project
+<a href="https://github.com/Akhouri-Systems/APIC"><img src="assets/readme/badge-most-downloaded.svg" alt="Most downloaded product of Akhouri Systems" width="560"></a>
 
-If APIC saved you time, **drop a star.** It helps more people discover the project and directly fuels future development.
+<br>
 
-<a href="https://github.com/Akhouri-Anmol-Kumar/APIC">
-<img src="https://img.shields.io/github/stars/Akhouri-Anmol-Kumar/APIC?style=for-the-badge&label=STAR%20APIC&color=C9A84C&labelColor=0a0a0a&logo=github&logoColor=C9A84C" height="40" />
-</a>
-
-<br><br>
-
-<a href="https://star-history.com/#Akhouri-Anmol-Kumar/APIC&Date">
-<img src="https://api.star-history.com/svg?repos=Akhouri-Anmol-Kumar/APIC&type=Date&theme=dark" width="520" alt="Star history" />
-</a>
+<a href="https://github.com/Akhouri-Systems/APIC/releases"><img src="https://img.shields.io/github/downloads/Akhouri-Systems/APIC/total?style=for-the-badge&label=TOTAL%20DOWNLOADS&labelColor=000000&color=ffffff" alt="Total downloads"></a>
+<a href="https://github.com/Akhouri-Systems/APIC/stargazers"><img src="https://img.shields.io/github/stars/Akhouri-Systems/APIC?style=for-the-badge&label=STARS&labelColor=000000&color=ffffff" alt="Stars"></a>
+<a href="https://github.com/Akhouri-Systems/APIC/forks"><img src="https://img.shields.io/github/forks/Akhouri-Systems/APIC?style=for-the-badge&label=FORKS&labelColor=000000&color=ffffff" alt="Forks"></a>
 
 </div>
 
 <br>
 
----
-
-<br>
-
-<h1 align="center">👨‍💻 Developer</h1>
-
-<div align="center">
-
-**Akhouri Anmol Kumar**
-<br>
-Founder, **Akhouri Systems**
-<br>
-<sub>Building modern desktop software for Windows.</sub>
-
-<br>
-
-[![GitHub](https://img.shields.io/badge/GitHub-000000?style=for-the-badge&logo=github&logoColor=C9A84C)](https://github.com/Akhouri-Anmol-Kumar)
-[![Dev.to](https://img.shields.io/badge/Dev.to-000000?style=for-the-badge&logo=devdotto&logoColor=C9A84C)](https://dev.to/akhourianmolkumar)
-
-</div>
-
-<img src="https://capsule-render.vercel.app/api?type=venom&color=0:1a1a1a,50:0a0a0a,100:1a1a1a&height=160&section=footer&text=Made%20with%20%E2%9D%A4%EF%B8%8F%20in%20India&fontSize=22&fontColor=C9A84C&fontAlignY=70&animation=fadeIn" width="100%" />
+<img src="assets/readme/footer.svg" alt="An Akhouri Systems product" width="100%">
