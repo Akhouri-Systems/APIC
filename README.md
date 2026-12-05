@@ -1,10 +1,10 @@
 <div align="center">
 
-<img src="assets/readme/hero.svg" alt="APIC - Advanced Image Processing Center" width="100%">
+<img src="readme/hero.svg" alt="APIC - Advanced Image Processing Center" width="100%">
 
 <br><br>
 
-<a href="#"><img src="assets/readme/download.svg" alt="Download APIC for Windows" width="640"></a>
+<a href="#"><img src="readme/download.svg" alt="Download APIC for Windows" width="640"></a>
 
 <br>
 
@@ -22,21 +22,21 @@
 
 <br>
 
-<img src="assets/readme/stats.svg" alt="APIC by the numbers" width="100%">
+<img src="readme/stats.svg" alt="APIC by the numbers" width="100%">
 
 <br>
 
-<img src="assets/readme/app.svg" alt="APIC editor interface" width="100%">
+<img src="readme/app.svg" alt="APIC editor interface" width="100%">
 
 <br>
 
-<img src="assets/readme/h01.svg" alt="01 Why APIC" width="100%" id="why-apic">
+<img src="readme/h01.svg" alt="01 Why APIC" width="100%" id="why-apic">
 
-<img src="assets/readme/bento.svg" alt="Six ideas APIC is built around" width="100%">
+<img src="readme/bento.svg" alt="Six ideas APIC is built around" width="100%">
 
 <br>
 
-<img src="assets/readme/h02.svg" alt="02 Colour science" width="100%" id="colour-science">
+<img src="readme/h02.svg" alt="02 Colour science" width="100%" id="colour-science">
 
 APIC treats colour as a first-class citizen. Pixels stay in floating point from the moment a file opens until the single, final quantisation on export, and every profile you open is kept, not flattened.
 
@@ -52,7 +52,7 @@ APIC treats colour as a first-class citizen. Pixels stay in floating point from 
 
 <br>
 
-<img src="assets/readme/h03.svg" alt="03 Editing suite" width="100%" id="editing-suite">
+<img src="readme/h03.svg" alt="03 Editing suite" width="100%" id="editing-suite">
 
 | | |
 |:--|:--|
@@ -73,7 +73,7 @@ Nothing is destructive. Your original file is never written to unless you tell i
 
 <br>
 
-<img src="assets/readme/h04.svg" alt="04 Develop and formats" width="100%" id="develop--formats">
+<img src="readme/h04.svg" alt="04 Develop and formats" width="100%" id="develop--formats">
 
 | Group | Formats |
 |:--|:--|
@@ -88,7 +88,7 @@ Open formats are detected at startup, so the app only offers what your machine c
 
 <br>
 
-<img src="assets/readme/h05.svg" alt="05 Export and privacy" width="100%" id="export--privacy">
+<img src="readme/h05.svg" alt="05 Export and privacy" width="100%" id="export--privacy">
 
 ### Smart Export and Format Advisor
 
@@ -105,7 +105,7 @@ Before a photo leaves your machine, APIC shows you what it is carrying: GPS coor
 
 <br>
 
-<img src="assets/readme/h06.svg" alt="06 Batch and search" width="100%" id="batch--search">
+<img src="readme/h06.svg" alt="06 Batch and search" width="100%" id="batch--search">
 
 ### Batch Studio `Ctrl+3`
 
@@ -121,7 +121,7 @@ Every action in APIC is one keystroke away. Type what you want to do and press E
 
 <br>
 
-<img src="assets/readme/h07.svg" alt="07 Engine" width="100%" id="engine">
+<img src="readme/h07.svg" alt="07 Engine" width="100%" id="engine">
 
 APIC ships with two interchangeable processing engines that are tested against each other.
 
@@ -138,7 +138,7 @@ APIC ships with two interchangeable processing engines that are tested against e
 
 <br>
 
-<img src="assets/readme/h08.svg" alt="08 Spec sheet" width="100%" id="spec-sheet">
+<img src="readme/h08.svg" alt="08 Spec sheet" width="100%" id="spec-sheet">
 
 | Category | Specification |
 |:--|:--|
@@ -179,13 +179,13 @@ APIC ships with two interchangeable processing engines that are tested against e
 
 <br>
 
-<img src="assets/readme/h09.svg" alt="09 Platforms" width="100%" id="platforms">
+<img src="readme/h09.svg" alt="09 Platforms" width="100%" id="platforms">
 
-<img src="assets/readme/platforms.svg" alt="Windows available, Linux in development, macOS planned" width="100%">
+<img src="readme/platforms.svg" alt="Windows available, Linux in development, macOS planned" width="100%">
 
 <br>
 
-<img src="assets/readme/h10.svg" alt="10 Build from source" width="100%" id="build-from-source">
+<img src="readme/h10.svg" alt="10 Build from source" width="100%" id="build-from-source">
 
 ```bash
 git clone https://github.com/Akhouri-Systems/APIC.git
@@ -207,7 +207,7 @@ pyinstaller apic.spec         # package a standalone build
 
 <div align="center">
 
-<a href="https://github.com/Akhouri-Systems/APIC"><img src="assets/readme/badge-most-downloaded.svg" alt="Most downloaded product of Akhouri Systems" width="560"></a>
+<a href="https://github.com/Akhouri-Systems/APIC"><img src="readme/badge-most-downloaded.svg" alt="Most downloaded product of Akhouri Systems" width="560"></a>
 
 <br>
 
@@ -219,4 +219,4 @@ pyinstaller apic.spec         # package a standalone build
 
 <br>
 
-<img src="assets/readme/footer.svg" alt="An Akhouri Systems product" width="100%">
+<img src="readme/footer.svg" alt="An Akhouri Systems product" width="100%">
