@@ -31,7 +31,7 @@ cd APIC-linux-x86_64
 apic
 ```
 
-- 64-bit Linux desktop (X11 or Wayland). APIC also appears in your applications menu after installing (if the `apic` command is not found, log out and back in, or start it from the menu).
+- 64-bit Linux desktop. APIC also appears in your applications menu after installing (if the `apic` command is not found, log out and back in, or start it from the menu).
 - If the window does not open, install the Qt helper library: `sudo apt install libxcb-cursor0` (Debian/Ubuntu/Kali), `sudo dnf install xcb-util-cursor` (Fedora) or `sudo pacman -S xcb-util-cursor` (Arch).
 - The build was made on a current rolling distribution (Kali Linux), so very old distributions may not be able to run it.
 - Remove it with `./uninstall.sh`. Your settings and logs are kept in `~/.config/Akhouri Systems` and `~/.local/share/Akhouri Systems`.
