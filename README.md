@@ -8,10 +8,14 @@
 
 <br>
 
+<a href="https://github.com/Akhouri-Systems/APIC/releases/latest/download/APIC_v2_for_Linux.tar.gz"><img src="readme/download-linux.svg" alt="Download APIC for Linux" width="640"></a>
+
+<br>
+
 <a href="https://github.com/Akhouri-Systems/APIC/stargazers"><img src="https://img.shields.io/github/stars/Akhouri-Systems/APIC?style=for-the-badge&label=STARS&labelColor=000000&color=ffffff" alt="Stars"></a>
 <a href="https://github.com/Akhouri-Systems/APIC/forks"><img src="https://img.shields.io/github/forks/Akhouri-Systems/APIC?style=for-the-badge&label=FORKS&labelColor=000000&color=ffffff" alt="Forks"></a>
 <a href="https://github.com/Akhouri-Systems/APIC/releases"><img src="https://img.shields.io/github/downloads/Akhouri-Systems/APIC/total?style=for-the-badge&label=DOWNLOADS&labelColor=000000&color=ffffff" alt="Downloads"></a>
-<img src="https://img.shields.io/badge/PLATFORM-WINDOWS-000000?style=for-the-badge&labelColor=000000&color=ffffff" alt="Windows">
+<img src="https://img.shields.io/badge/PLATFORM-WINDOWS%20%2B%20LINUX-000000?style=for-the-badge&labelColor=000000&color=ffffff" alt="Windows and Linux">
 
 <br><br>
 
@@ -75,7 +79,7 @@
 <br>
 
 <a name="platforms"></a>
-<img src="readme/sec10.svg" alt="Platforms: Windows available, Linux in development, macOS planned" width="100%">
+<img src="readme/sec10.svg" alt="Platforms: Windows and Linux available, macOS planned" width="100%">
 
 <br>
 
